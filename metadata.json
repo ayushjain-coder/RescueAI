@@ -1,0 +1,7 @@
+{
+  "name": "RescueAI - Emergency Response Copilot",
+  "description": "AI-powered emergency-response copilot providing real-time multimodal incident intake, instant triage & response planning, and interactive dispatch telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
