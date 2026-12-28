@@ -1,11 +1,9 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 
-  <h1>Built with AI Studio</h2>
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+  <h1>RescueAI — Emergency Response Copilot</h2>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <p>RescueAI is a real-time emergency-response copilot powered by Gemini multimodal intelligence. Users can report incidents via text, voice dictation, or scene photos to instantly classify emergencies, assess severity, extract location and hazard details, and generate prioritized step-by-step response plans—all orchestrated inside an interactive tactical map, incident command room, responder fleet roster, and guided 60-second demo walkthrough.</p>
 
 </div>
